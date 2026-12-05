@@ -3,7 +3,8 @@
 
 Copies the pre-written forecast (entry.txt, next to this file) to the
 grader's output directory as entry.txt. Nothing else runs; nothing is
-written into the repository.
+written into the repository. The forecast text is fixed at build time
+so the output is byte-identical on every run.
 """
 
 import os
